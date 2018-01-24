@@ -1,0 +1,3 @@
+TP spaceships - invaders - star wars ...
+App class should be launch using following options (in eclipse) :
+-Djava.library.path="${project_loc}\target\natives" -Dorg.lwjgl.opengl.Display.allowSoftwareOpenGL=true
